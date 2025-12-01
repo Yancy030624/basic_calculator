@@ -1,0 +1,147 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+.wrapper {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    align-items: flex-start;
+    margin-top: 40px;
+}
+
+.calculator {
+    background-color: #f2f2f2;
+    padding: 20px;
+    width: 380px;
+    border: solid 1px #ccc;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+    border-radius: 10px;
+}
+
+#result {
+    width: 100px;
+    padding: 10px;
+    font-size: 24;
+    border: none;
+    box-shadow: 0 2px 5px rgba(red, green, blue, alpha) inset;
+    border-radius: 5px;
+}
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-gap: 10px;
+    margin-top: 20px;
+}
+
+button {
+    padding: 10px;
+    font-size: 24px;
+    border: none;
+    box-shadow: 0 2px 5px rgba(red, green, blue, alpha);
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #ddd;
+}
+.clear {
+    background-color: #ff4136;
+    color: #fff;
+}
+.number, .decimal {
+    background-color: #fff;
+    color: #333;
+}
+
+.operator {
+    background-color: #c5d882;
+    color: #fff;
+}
+
+.equals {
+    background-color: #889e91;
+    grid-row: span 3;
+    color: #fff;
+}
+
+#history {
+    width: 230px;
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+}
+
+#history h3 {
+    text-align: center;
+    margin-bottom: 10px;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+#history-list {
+    list-style: none;
+    padding: 0;
+    max-height: 350px;
+    overflow-y: auto;
+}
+
+#history-list li {
+    background: #f4f4f4;
+    margin-bottom: 6px;
+    padding: 8px;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+#history-list li:hover {
+    background: #e2e2e2;
+}
+
+
+#history {
+  width: 230px;
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+}
+
+#history-list {
+  list-style: none;
+  padding: 0;
+  max-height: 300px;     
+  overflow-y: auto;
+  margin-bottom: 10px;
+}
+
+#clear-history {
+  width: 100%;
+  padding: 8px;
+  border: none;
+  background: #ff4136;
+  color: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+#clear-history:hover {
+  background: #d62c23;
+}
+
+.fade-in {
+  animation: fadeIn .3s ease-in;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
